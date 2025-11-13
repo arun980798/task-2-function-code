@@ -1,10 +1,7 @@
-let person = {
-  name: "Arun",
-  age: 22,
-  city: "Delhi"
-};
-
-
-for (let kee in person){
-  console.log(`${kee} : ${person[kee]}`)
+function timot(){
+  setTimeout(()=>{
+console.log("time out")
+  },200)
 }
+
+timot()

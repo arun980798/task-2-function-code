@@ -166,3 +166,29 @@ let person = {
 for (let kee in person){
   console.log(`${kee} : ${person[kee]}`)
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+10. Use `setTimeout()` to log `"Time’s up!"` after 2
+seconds.
+
+function timot(){
+  setTimeout(()=>{
+console.log("time out")
+  },200)
+}
+
+timot()
