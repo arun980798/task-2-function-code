@@ -1,7 +1,9 @@
-function timot(){
-  setTimeout(()=>{
-console.log("time out")
-  },200)
+function highofun(aso){
+aso();
+aso();
 }
 
-timot()
+
+highofun(()=>{
+  console.log("higher order  function")
+})

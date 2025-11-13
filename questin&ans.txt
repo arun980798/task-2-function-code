@@ -192,3 +192,25 @@ console.log("time out")
 }
 
 timot()
+
+
+
+
+
+
+
+
+
+1. Write a higher-order function `runTwice(fn)` that
+takes another function and executes it two times.
+
+
+function highofun(aso){
+aso();
+aso();
+}
+
+
+highofun(()=>{
+  console.log("higher order  function")
+})
