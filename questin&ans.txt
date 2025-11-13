@@ -1,0 +1,50 @@
+1. Write a function `sayHello()` that prints `"Hello
+JavaScript"`.
+
+function sayhello(){
+  console.log("hello");
+}
+
+sayhello();
+
+
+
+
+
+
+
+
+2. Create a function `add(a, b)` that returns their sum
+and log the result.
+
+function add (a,b){
+console.log(a+b);
+}
+
+add(12,23);
+
+
+
+
+
+
+
+
+
+
+3. Write a function with a default parameter `name =
+"Guest"` that prints `"Hi <name>"`.
+
+function def(a="user"){
+  console.log(`hello  ${a}`)
+}
+
+def();
+
+
+
+
+
+
+
+
