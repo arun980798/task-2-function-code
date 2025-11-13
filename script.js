@@ -1,6 +1,10 @@
-let numbers = [10, 20, 30, 40, 50];
+let person = {
+  name: "Arun",
+  age: 22,
+  city: "Delhi"
+};
 
 
-for(let i =0;i<numbers.length;i++){
-  console.log(numbers[i])
+for (let kee in person){
+  console.log(`${kee} : ${person[kee]}`)
 }

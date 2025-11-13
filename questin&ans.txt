@@ -141,3 +141,28 @@ let numbers = [10, 20, 30, 40, 50];
 for(let i =0;i<numbers.length;i++){
   console.log(numbers[i])
 }
+
+
+
+
+
+
+
+
+
+
+
+
+9. Create an object `person` with keys `name`, `age`,
+and `city`, and print each key’s value.
+
+let person = {
+  name: "Arun",
+  age: 22,
+  city: "Delhi"
+};
+
+
+for (let kee in person){
+  console.log(`${kee} : ${person[kee]}`)
+}
