@@ -60,3 +60,17 @@ function res(...rs){
 }
 
 res(12,12,32,34,2,3,3,2,2,1,2,4)
+
+
+
+
+
+
+
+
+
+5. Create an IIFE that prints `"I run instantly!"`.
+
+(function(){
+  console.log("infe")
+})();
