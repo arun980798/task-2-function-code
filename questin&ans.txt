@@ -74,3 +74,25 @@ res(12,12,32,34,2,3,3,2,2,1,2,4)
 (function(){
   console.log("infe")
 })();
+
+
+
+
+
+
+
+
+
+
+
+6. Make a nested function where the inner one prints a
+variable from the outer one.
+
+function out(){
+  let a = 12;
+  function inner(){
+    console.log(a);
+  }
+  inner();
+}
+out();
