@@ -1,8 +1,11 @@
-function out(){
-  let a = 12;
-  function inner(){
-    console.log(a);
-  }
-  inner();
+function arrop(){
+  let ele = null;
+  let fruits = ["apple", "banana", "mango", "orange", "grapes"];
+
+   ele =fruits.shift();
+   fruits.push(ele);
+   console.log(fruits)
+
 }
-out();
+
+arrop();
